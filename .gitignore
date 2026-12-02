@@ -17,3 +17,6 @@ x86/
 # NuGet Packages
 **/[Pp]ackages/*
 !**/[Pp]ackages/build/
+*.suo
+*.log
+TestResults/
